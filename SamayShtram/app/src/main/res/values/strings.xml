@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Alarm</string>
+    <string name="enter_your_name">Enter Your Name</string>
+    <string name="enter_your_activity">Enter Your Activity</string>
+    <string name="select_the_date">Select The Date</string>
+    <string name="select_the_time">Select The Time</string>
+    <string name="set">Set</string>
+    <string name="fill_all_fields">Please fill all fields!</string>
+    <string name="activity_set_success_firebase">Activity Set Successfully on Firebase!</string>
+    <string name="activity_set_failure_firebase">Failed to set activity on Firebase: %1$s</string>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "836286723368",
+    "firebase_url": "https://samayshtram-8de7f-default-rtdb.firebaseio.com",
+    "project_id": "samayshtram-8de7f",
+    "storage_bucket": "samayshtram-8de7f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836286723368:android:913be1b5fdee169c298c1d",
+        "android_client_info": {
+          "package_name": "com.example.samayshtram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgWP1NfDEI0PkCfDUJDd0D4WiURp1e3Do"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

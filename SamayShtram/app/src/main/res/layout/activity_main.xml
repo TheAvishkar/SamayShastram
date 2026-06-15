@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="70px"
+    android:orientation="vertical"
+    android:paddingTop="10px">
+
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="50px"
+        android:fontFamily="sans-serif-smallcaps"
+        android:text="SamayShtram"
+        android:textAlignment="center"
+        android:textColor="@color/design_default_color_primary"
+        android:textSize="55px"
+        android:visibility="visible" />
+
+    <EditText
+        android:id="@+id/ed1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:hint="@string/enter_your_name"
+        android:inputType="textPersonName"
+        android:padding="20px"
+        android:autofillHints="Enter Name"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="30px"
+        android:background="@drawable/design" />
+
+    <EditText
+        android:id="@+id/ed2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:hint="@string/enter_your_activity"
+        android:inputType="text"
+        android:padding="20px"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="30px"
+        android:background="@drawable/design" />
+
+    <EditText
+        android:id="@+id/ed3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:hint="@string/select_the_date"
+        android:inputType="none"
+        android:enabled="true"
+        android:focusable="true"
+        android:focusableInTouchMode="false"
+        android:clickable="true"
+        android:padding="20px"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="30px"
+        android:background="@drawable/design" />
+
+    <EditText
+        android:id="@+id/ed4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:hint="@string/select_the_time"
+        android:inputType="none"
+        android:enabled="true"
+        android:focusable="true"
+        android:focusableInTouchMode="false"
+        android:clickable="true"
+        android:padding="20px"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="30px"
+        android:background="@drawable/design" />
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="70px"
+        android:text="@string/set"
+        android:fontFamily="sans-serif-smallcaps"
+        android:background="@drawable/design" />
+
+</LinearLayout>
